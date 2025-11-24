@@ -1,0 +1,26 @@
+server:
+  # This port MUST be different from AuthService (8081)
+  port: 8082
+
+spring:
+  application:
+    name: user-service
+
+  datasource:
+    # Connection string to your MySQL database 'micro_db'
+    url: jdbc:mysql://localhost:3306/micro_db
+    # CHANGE THIS to your actual MySQL username
+    username: appfuxion
+    # CHANGE THIS to your actual MySQL password
+    password: appfuxion
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    # Automatically updates database table structure (schema)
+    hibernate:
+      ddl-auto: update
+    # Shows SQL queries in the console (helpful for debugging)
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
