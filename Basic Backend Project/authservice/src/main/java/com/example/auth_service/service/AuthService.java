@@ -24,7 +24,6 @@ public class AuthService {
 
         if (userBox.isPresent()) {
             User user = userBox.get();
-            // getPassword() otomatis tersedia berkat @Data
             if (passwordEncoder.matches(password, user.getPassword())) {
                 return jwtUtil.generateToken(user.getUsername());
             }

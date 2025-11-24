@@ -23,16 +23,13 @@ public class AuthController {
         }
     }
 
-    // --- MANUAL AUTH RESPONSE (Tanpa Lombok) ---
     static class AuthResponse {
         private String token;
 
-        // Constructor Manual
         public AuthResponse(String token) {
             this.token = token;
         }
 
-        // Getter Manual
         public String getToken() {
             return token;
         }

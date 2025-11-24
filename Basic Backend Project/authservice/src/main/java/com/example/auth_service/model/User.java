@@ -12,10 +12,8 @@ public class User {
     private String username;
     private String password;
 
-    // --- CONSTRUCTOR ---
     public User() {} // Wajib
 
-    // --- GETTER & SETTER MANUAL (Pengganti @Data) ---
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 

@@ -22,6 +22,6 @@ public class User {
     private String fullName;
     private Integer age;
     private String role;
-//    // Semua Getter, Setter, dan Constructor otomatis dibuat oleh Lombok
+
 
 }
